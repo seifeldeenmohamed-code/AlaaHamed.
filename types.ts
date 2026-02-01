@@ -3,7 +3,7 @@ export type IconName =
     | 'HeartHandshake' | 'Users' | 'BookHeart' | 'Clapperboard' | 'BookMarked'
     | 'GraduationCap' | 'Sparkles' | 'ClipboardCheck' | 'Repeat' | 'Sun'
     | 'Moon' | 'FileText' | 'UserCircle' | 'MicVocal' | 'Mail' | 'Lock' | 'X'
-    | 'ExternalLink';
+    | 'ExternalLink' | 'List';
 
 export interface Video {
     id: string;

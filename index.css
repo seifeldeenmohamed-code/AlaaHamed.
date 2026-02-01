@@ -1,0 +1,3 @@
+/* minimal stylesheet so the file exists to avoid 404s */
+html, body, #root { height: 100%; }
+* { box-sizing: border-box; }
